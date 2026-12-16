@@ -2,6 +2,8 @@
 
 A Java application developed for the **SDAT & DevOps Combined QAP 1** at Keyin College. This project demonstrates object-oriented programming, unit testing, clean code practices, Git branching, and continuous integration.
 
+[![Java Tests](https://github.com/meganhickey/event-booking-system/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/meganhickey/event-booking-system/actions/workflows/tests.yml)
+
 ## Features
 
 - Create an event with a name and maximum capacity.
